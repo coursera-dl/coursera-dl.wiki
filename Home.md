@@ -13,7 +13,7 @@ https://www.coursera.org/learn/project-planning/home/welcome
 
 Regular courses have URLs similar to this:   
 https://class.coursera.org/projects101-002/auth  
---> **projects101-002** is the name of the course.
+--> **projects101-002** is the name of the course.   
 --> Note that this URL will be accessible after you have signed the Honor Code for the class.
 
 
