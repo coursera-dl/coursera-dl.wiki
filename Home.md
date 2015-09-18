@@ -12,7 +12,9 @@ https://www.coursera.org/learn/project-planning/home/welcome
 --> **project-planning** is the name of the course to download (ignore the /home/welcome part.)
 
 Regular courses have URLs similar to this:   
-https://www.coursera.org/course/projects101    
---> **projects101** is the name of the course.
+https://class.coursera.org/projects101-002/auth  
+--> **projects101-002** is the name of the course.
+--> Note that this URL will be accessible after you have signed the Honor Code for the class.
 
-When using coursera-dl, you would provide the names above to download these courses. Replace the examples with the names available in your preferred course URLs.
+
+When using coursera-dl, you would provide the names above to download these courses. Replace the examples with the names provided within your preferred course URLs.
